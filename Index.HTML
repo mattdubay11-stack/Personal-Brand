@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Matt — Brand Builder & Growth Strategist</title>
+  <meta name="description" content="Matt — marketing, sales & entrepreneurship. Aesthetic, raw, stylish, luxurious brand strategy and growth." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <meta property="og:title" content="Matt — Brand Builder" />
+  <meta property="og:description" content="I blend business strategy with bold creativity to build aesthetic, raw, and luxurious brands." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1529335764851-2b1f6f1a6b32?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" />
+  <style>
+    :root{
+      --bg:#07060a;
+      --panel:#0f0e13;
+      --muted:#9aa0a6;
+      --accent:#c9a84b; /* soft gold */
+      --accent-2:#ffd57a;
+      --glass: rgba(255,255,255,0.03);
+      --radius:18px;
+      font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:
+        radial-gradient(1200px 600px at 10% 10%, rgba(201,168,75,0.06), transparent 10%),
+        radial-gradient(900px 500px at 90% 90%, rgba(255,213,122,0.03), transparent 10%),
+        var(--bg);
+      color:#e9e9ea;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      font-size:16px;
+    }
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{
+      position:sticky;top:0;z-index:40;
+      backdrop-filter: blur(6px);
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-bottom:1px solid rgba(255,255,255,0.03);
+      padding:18px 0;
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:800;letter-spacing:2px;font-size:18px;color:var(--accent)}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600;font-size:14px}
+    nav a:hover{color: #fff; text-decoration:underline}
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;padding:48px 0}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:1px;margin-bottom:10px}
+    h1{font-size:48px;margin:0 0 12px;line-height:1.02;letter-spacing:-1px;}
+    .lead{color:var(--muted);max-width:56ch;font-size:18px;margin-bottom:18px}
+    .cta{display:flex;gap:12px}
+    .btn{
+      display:inline-block;padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none;border:1px solid rgba(255,255,255,0.06);
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+      color:#fff;
+      transition:transform .18s ease, box-shadow .18s ease;
+    }
+    .btn-ghost{background:transparent;color:var(--accent);border:1px solid rgba(201,168,75,0.18)}
+    .btn:hover{transform:translateY(-4px);box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+    /* RIGHT CARD */
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);padding:22px;border:1px solid rgba(255,255,255,0.04);box-shadow:0 8px 40px rgba(2,2,4,0.6)
+    }
+    .hero-image{height:260px;border-radius:12px;background-size:cover;background-position:center;margin-bottom:14px}
+    .tag{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.03);font-size:12px;color:var(--muted);margin-bottom:10px}
+    /* sections */
+    section{padding:64px 0;border-top:1px solid rgba(255,255,255,0.02)}
+    .section-title{font-size:22px;font-weight:700;margin:0 0 18px}
+    .grid{display:grid;gap:18px}
+    .three{grid-template-columns:repeat(3,1fr)}
+    .two{grid-template-columns:repeat(2,1fr)}
+    .card-plain{background:var(--panel);padding:18px;border-radius:14px;border:1px solid rgba(255,255,255,0.03)}
+    .muted{color:var(--muted)}
+    /* portfolio */
+    .portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .project{border-radius:12px;overflow:hidden;position:relative;border:1px solid rgba(255,255,255,0.04)}
+    .project img{width:100%;height:220px;object-fit:cover;display:block}
+    .project .meta{padding:12px;background:linear-gradient(180deg, rgba(0,0,0,0.02), transparent);color:#ddd}
+    .project .meta h4{margin:0 0 6px}
+    .project .meta p{margin:0;font-size:13px;color:var(--muted)}
+    /* contact */
+    .contact-grid{display:grid;grid-template-columns:1fr 340px;gap:18px}
+    input, textarea{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#fff;outline:none}
+    textarea{min-height:130px;resize:vertical}
+    .socials{display:flex;gap:12px;align-items:center}
+    .socials a{color:var(--muted);text-decoration:none;font-weight:700}
+    footer{padding:28px 0;color:var(--muted);border-top:1px solid rgba(255,255,255,0.02)}
+    /* responsiveness */
+    @media (max-width:1024px){
+      .hero{grid-template-columns:1fr;gap:28px}
+      .portfolio-grid{grid-template-columns:repeat(2,1fr)}
+      .contact-grid{grid-template-columns:1fr}
+    }
+    @media (max-width:640px){
+      h1{font-size:32px}
+      .portfolio-grid{grid-template-columns:1fr}
+      nav a{display:none}
+      .container{padding:18px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="nav">
+        <div class="brand">M A T T</div>
+        <nav>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero" id="home">
+        <div>
+          <div class="eyebrow">BRAND · GROWTH · STRATEGY</div>
+          <h1>Building aesthetic, raw, and luxurious brands that convert.</h1>
+          <p class="lead">I focus on marketing, sales, and entrepreneurship — where creative vision meets practical strategy. I design identities, craft funnels, and launch campaigns that feel premium and deliver measurable growth.</p>
+          <div class="cta">
+            <a class="btn" href="#contact">Work with me</a>
+            <a class="btn btn-ghost" href="mailto:hello@yourdomain.com?subject=Project%20Inquiry">Email — hello@yourdomain.com</a>
+          </div>
+
+          <div style="margin-top:28px" class="muted">
+            <strong style="color:var(--accent)">Focus:</strong> Brand Strategy · Sales Playbooks · Launch Execution · Visual Systems
+          </div>
+        </div>
+
+        <aside class="card">
+          <div class="hero-image" style="background-image:url('https://images.unsplash.com/photo-1503342452485-86f7a5f5a5f9?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=');"></div>
+          <div class="tag">Aesthetic · Raw · Luxurious</div>
+          <h3 style="margin:0 0 8px">Matt — Brand Builder & Growth Strategist</h3>
+          <p class="muted" style="margin:0 0 12px">I blend strategy with bold creativity: positioning, funnels, and design that scale brands and capture attention.</p>
+          <div style="display:flex;gap:10px;align-items:center">
+            <a class="btn" href="#work">Selected Work</a>
+            <a class="btn btn-ghost" href="https://instagram.com" target="_blank">Instagram</a>
+          </div>
+        </aside>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <h2 class="section-title">About</h2>
+        <div class="grid three">
+          <div class="card-plain">
+            <h3 style="margin-top:0">Who I am</h3>
+            <p class="muted">A marketer and entrepreneur with an obsession for premium aesthetics and scalable sales systems. I focus on results-first design and identity-driven growth.</p>
+          </div>
+          <div class="card-plain">
+            <h3 style="margin-top:0">How I work</h3>
+            <p class="muted">Research → Positioning → Creative Direction → Funnels → Measurement. I combine creative intuition with repeatable playbooks.</p>
+          </div>
+          <div class="card-plain">
+            <h3 style="margin-top:0">Why it matters</h3>
+            <p class="muted">Brands that are cohesive and strategic not only look powerful — they perform. I build systems that keep both vision and conversions aligned.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="services">
+        <h2 class="section-title">Services</h2>
+        <div class="grid three">
+          <div class="card-plain">
+            <h4 style="margin-top:0">Brand Strategy</h4>
+            <p class="muted">Positioning, messaging frameworks, visual direction, and identity systems for premium brands.</p>
+          </div>
+          <div class="card-plain">
+            <h4 style="margin-top:0">Growth & Sales</h4>
+            <p class="muted">Funnel builds, outreach, conversion optimization, and analytics-driven experimentation.</p>
+          </div>
+          <div class="card-plain">
+            <h4 style="margin-top:0">Launch & Campaigns</h4>
+            <p class="muted">Go-to-market planning, creative assets, and hands-on execution for product drops and service launches.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- WORK -->
+      <section id="work">
+        <h2 class="section-title">Selected Work</h2>
+        <div class="portfolio-grid">
+          <div class="project">
+            <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Project image">
+            <div class="meta">
+              <h4>Luxury Drop — Launch</h4>
+              <p>Branding and integrated launch — positioning, visual system, and direct conversion strategy.</p>
+            </div>
+          </div>
+
+          <div class="project">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Project image">
+            <div class="meta">
+              <h4>Direct-Response Funnel</h4>
+              <p>Funnel architecture, copy iterations, and A/B optimization that increased conversion rates.</p>
+            </div>
+          </div>
+
+          <div class="project">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Project image">
+            <div class="meta">
+              <h4>Visual Identity System</h4>
+              <p>Logo, type, color system, and brand guidelines for a high-end product line.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <h2 class="section-title">Get in touch</h2>
+        <div class="contact-grid">
+          <div>
+            <div class="card-plain">
+              <p class="muted">Whether it's a project, collaboration, or idea — tell me about it. I reply to real messages.</p>
+              <form id="contactForm" style="margin-top:16px">
+                <input id="name" placeholder="Your name" required />
+                <div style="height:12px"></div>
+                <input id="email" placeholder="Your email" required />
+                <div style="height:12px"></div>
+                <textarea id="message" placeholder="Tell me about the project" required></textarea>
+                <div style="height:12px"></div>
+                <div style="display:flex;justify-content:flex-end">
+                  <button class="btn" type="submit">Send message</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <aside>
+            <div class="card-plain">
+              <h4 style="margin-top:0">Contact</h4>
+              <p class="muted">Email: <a href="mailto:hello@yourdomain.com" style="color:var(--accent);text-decoration:none">hello@yourdomain.com</a></p>
+              <p class="muted">Phone: <a href="tel:+1234567890" style="color:var(--accent);text-decoration:none">+1 (234) 567-890</a></p>
+
+              <div style="height:16px"></div>
+              <div class="socials">
+                <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+              </div>
+
+              <div style="height:18px"></div>
+              <p class="muted" style="font-size:13px">Based in the U.S. — available for freelance and partnerships.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <footer>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <div>© <span id="year"></span> Matt — Brand Builder. All rights reserved.</div>
+          <div class="muted">Built with a focus on style, strategy, and results.</div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    // Fill year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Contact form: open mailto with prefilled subject/body (no server required)
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = encodeURIComponent(document.getElementById('name').value.trim());
+      const email = encodeURIComponent(document.getElementById('email').value.trim());
+      const message = encodeURIComponent(document.getElementById('message').value.trim());
+      const subject = encodeURIComponent('Website inquiry from ' + (name || email));
+      const body = encodeURIComponent(
+        `Name: ${name || '[no name]'}%0D%0AEmail: ${email}%0D%0A%0D%0A${message}`
+      );
+      // fallback to mailto
+      window.location.href = `mailto:hello@yourdomain.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
